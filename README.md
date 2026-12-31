@@ -1,101 +1,31 @@
 # Hi, I'm Bilal Volkan Taş 👋
 
-💻 Computer Engineering Student at Iskenderun Technical University  
-🚀 Interested in Backend Development, Software Architecture & Software Engineering  
-🚁 Software Team Captain – Anka | TEKNOFEST Fighting UAV Finalist
+**Computer Engineering student · Backend developer (ASP.NET Core)**
 
-ASP.NET Core • Clean Architecture • CQRS • REST APIs • SQL • Redis • Docker
+I build backend systems with ASP.NET Core and work on autonomous UAV software. I was software team captain of Anka, a finalist team in the TEKNOFEST Fighting UAV competition.
 
----
-
-## 👨‍💻 About Me
-
-I am a Computer Engineering student interested in backend development, software
-architecture, and building reliable and maintainable software systems.
-
-Through university projects, software competitions, UAV development, and
-professional internship experience, I have gained hands-on experience in
-backend development, API design, software architecture, databases, testing,
-and system integration.
-
-- 🎓 Computer Engineering Student – Iskenderun Technical University
-- 💻 Focused on Backend Development and Software Engineering
-- 🏗️ Interested in Clean Architecture, CQRS and scalable software systems
-- 🚁 Software Team Captain in Anka, a TEKNOFEST Fighting UAV finalist team
-- 📱 Experience with Flutter and mobile application development
-- 🌱 Currently improving my skills in System Design, Software Architecture,
-  Design Patterns and Advanced ASP.NET Core
-- 💼 Open to Software Engineering and Long-Term Internship opportunities
+💼 Open to software engineering roles and long-term internships.
+📫 [tbilalvolkan@gmail.com](mailto:tbilalvolkan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/bilal-volkan-ta%C5%9F-592975305/)
 
 ---
 
-# 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
-## 💻 Programming Languages
-
-- Python
-- C#
-- C
-- Java
-- Dart
-- SQL
-
-## ⚙️ Backend Development
-
-- ASP.NET Core
-- .NET
-- REST API
-- Entity Framework Core
-- JWT Authentication
-- Swagger / OpenAPI
-- Redis
-
-## 🏗️ Software Architecture
-
-- Clean Architecture
-- CQRS
-- MediatR
-- Repository Pattern
-- Dependency Injection
-- FluentValidation
-- SOLID Principles
-- Object-Oriented Programming
-
-## 🗄️ Databases
-
-- SQL Server
-- MySQL
-
-## 📱 Mobile Development
-
-- Flutter
-- Dart
-
-## 🚁 UAV & Computer Vision
-
-- MAVLink
-- Gazebo / SITL
-- MediaPipe
-- Computer Vision
-- Object Tracking
-- UAV Telemetry
-
-## 🔧 Tools & Platforms
-
-- Git
-- GitHub
-- Docker
-- Postman
-- Swagger
-- Visual Studio
-- VS Code
-- Android Studio
+| Area | Technologies |
+|---|---|
+| Languages | C#, Python, Dart, SQL, Java, C |
+| Backend | ASP.NET Core, REST APIs, Entity Framework Core, JWT, Redis, Swagger |
+| Architecture | Clean Architecture, CQRS, MediatR, Repository Pattern, SOLID |
+| Databases | SQL Server, PostgreSQL, MySQL |
+| Mobile | Flutter |
+| UAV and vision | MAVLink, Gazebo / SITL, YOLO, OpenCV, MediaPipe |
+| Tools | Git, Docker, Postman, Visual Studio, VS Code, Android Studio |
 
 ---
 
-# 💼 Experience
+## 💼 Experience
 
-## Backend Software Intern
+### Backend Software Intern
 
 **Izmir Katip Celebi University – Department of Information Technology**  
 **2026**
@@ -117,16 +47,25 @@ enterprise application.
 
 ---
 
-# 🚀 Projects
+## 🚀 Projects
 
-## 🚁 Anka – TEKNOFEST Fighting UAV
+### ✈️ SkyRoute Logistics
+
+Airline cargo and flight management system with an MVC admin interface and a REST API. [View the code](https://github.com/BilalVolkanTas/SkyRouteLogistics)
+
+**Technologies:**  
+`ASP.NET Core MVC` `Entity Framework Core` `PostgreSQL`
+
+---
+
+### 🚁 Anka – TEKNOFEST Fighting UAV
 
 **Software Team Captain**
 
 Anka is a UAV project developed for the TEKNOFEST Fighting UAV competition.
 The team became a finalist in the competition.
 
-### Contributions
+#### Contributions
 
 - Worked on autonomous UAV systems and mission software.
 - Developed GPS-based UAV tracking systems.
@@ -141,7 +80,7 @@ The team became a finalist in the competition.
 
 ---
 
-## 📱 ISTEFEST – StudyFlow AI
+### 📱 ISTEFEST – StudyFlow AI
 
 **🥇 1st Place**
 
@@ -151,7 +90,7 @@ ISTEFEST project at Iskenderun Technical University.
 The application aims to analyze the user's study process and provide
 feedback related to focus and stress.
 
-### Contributions
+#### Contributions
 
 - Contributed to the development of the mobile application using Flutter
   and Dart.
@@ -164,9 +103,9 @@ feedback related to focus and stress.
 
 ---
 
-# 🏆 Achievements
+## 🏆 Achievements
 
-## TEKNOFEST Fighting UAV Competition
+### TEKNOFEST Fighting UAV Competition
 
 **Finalist – Anka Team**  
 **2026**
@@ -175,44 +114,9 @@ Software Team Captain
 
 ---
 
-## ISTEFEST Project Competition
+### ISTEFEST Project Competition
 
 **🥇 1st Place**  
 **2025**
 
 StudyFlow AI Project
-
----
-
-# 📚 Currently Learning
-
-- Advanced ASP.NET Core
-- System Design
-- Software Architecture
-- Design Patterns
-- Software Testing
-- Scalable Backend Systems
-- Modern Software Development Practices
-
----
-
-# 🎯 Career Goal
-
-My goal is to become a strong Backend Software Engineer and build reliable,
-maintainable, and scalable software systems.
-
-I am particularly interested in backend development, software architecture,
-system design, and modern software engineering practices.
-
----
-
-# 📫 Contact
-
-📧 Email: [tbilalvolkan@gmail.com](mailto:tbilalvolkan@gmail.com)
-
-💼 LinkedIn:  
-[Bilal Volkan Taş](https://www.linkedin.com/in/bilal-volkan-ta%C5%9F-592975305/)
-
----
-
-⭐ Thanks for visiting my profile!
